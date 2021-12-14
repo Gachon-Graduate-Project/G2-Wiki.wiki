@@ -10,6 +10,6 @@ In this situation, even though it is sometimes the same brand, online prices may
 **Therefore, ‘내 손안의 장보기’ helps consumers make reasonable choices even in offline markets.**
 
 ## Presentation 
-* Member: 신민오, 이강욱, 김민지
 * [Youtube](https://www.youtube.com/watch?v=7TvPDITzIf0)
+* 
 
