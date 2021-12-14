@@ -11,5 +11,5 @@ In this situation, even though it is sometimes the same brand, online prices may
 
 ## Presentation 
 * [Youtube](https://www.youtube.com/watch?v=7TvPDITzIf0)
-* 
+* [PPT](https://github.com/Gachon-Graduate-Project/G2-Wiki/files/7710516/Graduation.Project2.pptx)
 
